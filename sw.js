@@ -1,5 +1,5 @@
-/* Service worker – Nouveau CHU Ibn Sina de Rabat (version 32d4d6e24a) */
-const CACHE = "chu-ibn-sina-32d4d6e24a";
+/* Service worker – Nouveau CHU Ibn Sina de Rabat (version f6fd17b6e9) */
+const CACHE = "chu-ibn-sina-f6fd17b6e9";
 const PRECACHE = [
  "./",
  "assets/fonts/cairo-arabic-400-normal.woff2",
